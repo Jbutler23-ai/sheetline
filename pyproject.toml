@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sheetline"
-version = "0.1.0"
-description = "A spreadsheet calculation engine with tracked formula dependencies"
+version = "0.2.0"
+description = "A workbook engine with stable cell references and structural edits"
 requires-python = ">=3.11"
 license = {text = "MIT"}
 dependencies = []

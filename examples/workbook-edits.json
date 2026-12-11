@@ -1,0 +1,5 @@
+[
+  {"op": "set", "sheet": "Stock", "cells": {"B3": 90}},
+  {"op": "move_rows", "sheet": "Stock", "start": 2, "count": 1, "destination": 5},
+  {"op": "move_columns", "sheet": "Stock", "start": 1, "count": 1, "destination": 3}
+]

@@ -1,0 +1,212 @@
+{
+  "format": 2,
+  "revision": 4,
+  "next_id": 22,
+  "sheets": [
+    {
+      "id": "s1",
+      "name": "Stock",
+      "rows": [
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "columns": [
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ],
+      "known_rows": [
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "known_columns": [
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "s14",
+      "name": "Plan",
+      "rows": [
+        "r15",
+        "r16",
+        "r17",
+        "r18"
+      ],
+      "columns": [
+        "c19",
+        "c20",
+        "c21"
+      ],
+      "known_rows": [
+        "r15",
+        "r16",
+        "r17",
+        "r18"
+      ],
+      "known_columns": [
+        "c19",
+        "c20",
+        "c21"
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "cell_id": [
+        "s1",
+        "r2",
+        "c10"
+      ],
+      "literal": "Generated workshop stock"
+    },
+    {
+      "cell_id": [
+        "s1",
+        "r3",
+        "c10"
+      ],
+      "literal": "Round feet"
+    },
+    {
+      "cell_id": [
+        "s1",
+        "r3",
+        "c11"
+      ],
+      "literal": 150
+    },
+    {
+      "cell_id": [
+        "s1",
+        "r4",
+        "c10"
+      ],
+      "literal": "Square panels"
+    },
+    {
+      "cell_id": [
+        "s1",
+        "r4",
+        "c11"
+      ],
+      "literal": 72
+    },
+    {
+      "cell_id": [
+        "s1",
+        "r5",
+        "c10"
+      ],
+      "literal": "Wooden pegs"
+    },
+    {
+      "cell_id": [
+        "s1",
+        "r5",
+        "c11"
+      ],
+      "literal": 30
+    },
+    {
+      "cell_id": [
+        "s14",
+        "r15",
+        "c19"
+      ],
+      "literal": "Generated workshop plan"
+    },
+    {
+      "cell_id": [
+        "s14",
+        "r16",
+        "c19"
+      ],
+      "literal": "Panel kits possible"
+    },
+    {
+      "cell_id": [
+        "s14",
+        "r16",
+        "c20"
+      ],
+      "formula": [
+        [
+          "ref",
+          [
+            "s1",
+            "r4",
+            "c11"
+          ]
+        ],
+        [
+          "number",
+          "6"
+        ],
+        [
+          "/",
+          null
+        ]
+      ]
+    },
+    {
+      "cell_id": [
+        "s14",
+        "r17",
+        "c19"
+      ],
+      "literal": "Total pieces"
+    },
+    {
+      "cell_id": [
+        "s14",
+        "r17",
+        "c20"
+      ],
+      "formula": [
+        [
+          "range",
+          [
+            [
+              "s1",
+              "r3",
+              "c11"
+            ],
+            [
+              "s1",
+              "r4",
+              "c11"
+            ],
+            [
+              "s1",
+              "r5",
+              "c11"
+            ]
+          ]
+        ],
+        [
+          "function",
+          [
+            "SUM",
+            1
+          ]
+        ]
+      ]
+    }
+  ]
+}
